@@ -1,0 +1,87 @@
+<!-- ===================== home.html ===================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currents'26 | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Poppins',sans-serif;background:radial-gradient(circle at top,#0a1a2f,#000);color:#e6f1ff}
+    header{position:fixed;top:0;width:100%;background:rgba(0,0,0,.6);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:15px 40px;z-index:1000}
+    header h1{font-family:'Orbitron',sans-serif;color:#00eaff}
+    nav a{margin-left:25px;text-decoration:none;color:#cce7ff}
+    nav a:hover{color:#00eaff}
+    .hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:url('https://images.unsplash.com/photo-1535223289827-42f1e9919769') center/cover no-repeat;position:relative}
+    .hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.7)}
+    .hero-content{position:relative;z-index:1;max-width:900px}
+    .hero h2{
+      font-family:'Orbitron',sans-serif;
+      font-size:3.5rem;
+      background:linear-gradient(90deg,#00eaff,#7f7cff);
+      /* Standard property */
+      background-clip: text;
+      color: transparent;
+
+      /* Vendor-prefixed for WebKit browsers (Chrome, Safari, Edge) */
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p{margin-top:20px;line-height:1.7}
+    section{padding:80px 60px}
+    .section-title{font-family:'Orbitron',sans-serif;color:#00eaff;font-size:2.2rem;margin-bottom:25px}
+    footer{text-align:center;padding:30px;background:#000;color:#7aa7ff}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Currents'26</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="tronicals.html">Tronicals</a>
+    <a href="accommodation.html">Accommodation</a>
+    <a href="about.html">About Us</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>CURRENTS'26</h2>
+    <p>
+      <strong>CURRENTS</strong> is the annual technical symposium organized by the Department of Electrical and Electronics Engineering
+      at the National Institute of Technology, Tiruchirappalli (NIT Trichy), popularly known as the Trical Department.
+      Conducted during the second week of February, CURRENTS provides a platform for students to showcase their technical skills,
+      compete with peers, and gain exposure to cutting‑edge developments in engineering and technology.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h3 class="section-title">Why CURRENTS?</h3>
+  <p>
+    With over a thousand participants in recent editions, CURRENTS has grown into one of the most prominent student‑driven
+    technical symposiums in the country. The fest features innovative technical events, advanced workshops, and keynote lectures
+    by leading academicians and industry experts.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Currents | Department of EEE, NIT Tiruchirappalli</p>
+</footer>
+</body>
+</html>
+
+
+<!-- ===================== about.html ===================== -->
+<!-- About Us page contains history, founding, participation scope, certificates, prizes, and official details -->
+
+<!-- ===================== events.html ===================== -->
+<!-- Events page will list all technical events, workshops, and competitions -->
+
+<!-- ===================== tronicals.html ===================== -->
+<!-- Tronicals page can be used for electronics‑focused flagship events -->
+
+<!-- ===================== accommodation.html ===================== -->
+<!-- Accommodation page will contain stay details, rules, and contacts -->
